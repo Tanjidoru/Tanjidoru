@@ -23,8 +23,8 @@ I am an **Application Software Engineering (D3 Rekayasa Perangkat Lunak Aplikasi
 
 ### 🌐 Connect with Me
 
-* **LinkedIn:** [Ali Ghimar Budiana](https://www.linkedin.com/in/your-linkedin-username)
-* **Email:** qlighimar2040@gmail.com
+* **LinkedIn:** [Ali Ghimar Budiana](www.linkedin.com/in/ali-ghimar-budiana-6b3b8738a)
+* **Email:** [Email](alighimar2040@gmail.com)
 
 <!--🎓 I’m a university student aspiring to become a Software Engineer  <br>💻 Currently learning Python, Java,   <br>🌱 Still a beginner in programming but eager to improve every day  <br>🔧 Practicing by building small projects to grow my skills  <br>🤝 Open to learning from others and collaborating on beginner-friendly projects  <br>🎯 Goal: Master programming fundamentals and become a professional Software Engineer-->
 
