@@ -1,20 +1,32 @@
-## Hi, i'm Ali Ghimar Budiana
+# Hi there, I'm Ali Ghimar Budiana 
 
-<!--
-**Tanjidoru/Tanjidoru** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I am an **Application Software Engineering (D3 Rekayasa Perangkat Lunak Aplikasi)** student at Telkom University with a strong passion for building functional, user-centered, and impactful software solutions. Currently focusing on web and backend application development, writing clean and maintainable code, and collaborating on real-world tech projects.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
-🎓 I’m a university student aspiring to become a Software Engineer  <br>💻 Currently learning Python, HTML, JavaScript, and CSS  <br>🌱 Still a beginner in programming but eager to improve every day  <br>🔧 Practicing by building small projects to grow my skills  <br>🤝 Open to learning from others and collaborating on beginner-friendly projects  <br>🎯 Goal: Master programming fundamentals and become a professional Software Engineer
+### 🛠️ Tech Stack & Core Skills
+
+* **Languages:** Java, PHP, JavaScript, 
+* **Frameworks & Runtime:** Laravel, Node.js *(currently learning)*
+* **Databases:** MySQL, PostgreSQL, NoSQL
+* **Tools & Design:** Git, GitHub, Figma
+
+---
+
+### 🎯 Current Focus
+
+* Building full-stack web application projects using Laravel, Node.js, and relational/NoSQL databases.
+* Sharpening backend architecture skills and exploring modern JavaScript ecosystems.
+* Open to project collaborations, tech discussions, and software engineering internship opportunities.
+
+---
+
+### 🌐 Connect with Me
+
+* **LinkedIn:** [Ali Ghimar Budiana](https://www.linkedin.com/in/your-linkedin-username)
+* **Email:** qlighimar2040@gmail.com
+
+<!--🎓 I’m a university student aspiring to become a Software Engineer  <br>💻 Currently learning Python, Java,   <br>🌱 Still a beginner in programming but eager to improve every day  <br>🔧 Practicing by building small projects to grow my skills  <br>🤝 Open to learning from others and collaborating on beginner-friendly projects  <br>🎯 Goal: Master programming fundamentals and become a professional Software Engineer-->
 
 # 📊 GitHub Stats:
 ![](https://github-readme-stats.vercel.app/api?username=Tanjidoru&theme=dark&hide_border=true&include_all_commits=false&count_private=false)<br/>
