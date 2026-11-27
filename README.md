@@ -29,7 +29,6 @@ I am an **Application Software Engineering (D3 Rekayasa Perangkat Lunak Aplikasi
 <!--🎓 I’m a university student aspiring to become a Software Engineer  <br>💻 Currently learning Python, Java,   <br>🌱 Still a beginner in programming but eager to improve every day  <br>🔧 Practicing by building small projects to grow my skills  <br>🤝 Open to learning from others and collaborating on beginner-friendly projects  <br>🎯 Goal: Master programming fundamentals and become a professional Software Engineer-->
 
 # 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=Tanjidoru&theme=dark&hide_border=true&include_all_commits=false&count_private=false)<br/>
 ![](https://nirzak-streak-stats.vercel.app/?user=Tanjidoru&theme=dark&hide_border=true)<br/>
 ![](https://github-readme-stats.vercel.app/api/top-langs/?username=Tanjidoru&theme=dark&hide_border=true&include_all_commits=false&count_private=false&layout=compact)
 
